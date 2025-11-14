@@ -1,0 +1,46 @@
+:root {
+  font-family: 'Inter', 'PingFang SC', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #f8fafc;
+  background-color: #040810;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --bg: radial-gradient(circle at 10% 20%, #1d2b53, transparent 55%),
+    radial-gradient(circle at 90% 10%, #0ea5e9, transparent 45%),
+    radial-gradient(circle at 50% 80%, #9333ea, transparent 40%);
+  --surface: rgba(15, 23, 42, 0.75);
+  --border: rgba(148, 163, 184, 0.25);
+  --muted: rgba(248, 250, 252, 0.75);
+  --accent: #38bdf8;
+  --accent-strong: #0ea5e9;
+  --success: #4ade80;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #040810;
+}
+
+a {
+  color: inherit;
+}
+
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  line-height: 1.2;
+}
